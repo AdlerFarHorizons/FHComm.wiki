@@ -1,2 +1,20 @@
+### 2018-01-27 Lou Nigra
+**Will use _master_ for flight today:** Changed my mind about loading the dev version for the flight today. I forgot that it's relatively easy to get the SD card out of the Ground Unit: Remove the lid and CAREFULLY (avoid bending) remove the larger shield cover.
+
+**Current Drain/Battery Life:** With the software changes being flown today, I decided to measure the Payload Unit current for battery life estimates:
+
+- 180 mA with good RF link to Ground Unit
+- 220 mA with no RF Link to Ground Unit.
+
+This was done by using an ammeter in the ground lead, probing the voltage across the ammeter terminals with an oscilloscope, triggering it on the signal and expanding the timescale to 1 s/div to capture a whole cycle, and activating the Measure menu so that the mean value is displayed. Using the ratio of the highest current reading on the power supply to the peak oscilloscope voltage to scale the mean value for the actual mean current.
+
+The 2x2 cell configuration provides 1500 mAH capacity. At full battery health, room temperature and good RF link:
+
+- Max Lifetime: 1500 / 180 = 8.2 hr
+
+Assuming 50% of the time at good RF link and allowing for 20% capacity reduction due to aging:
+
+- Expected lifetime: 1200 / 200 = 6 hr
+
 ### 2018-01-26 Lou Nigra
 Created a dev branch off the master that was intended for the Nite-Lite flight tomorrow in order to incorporate the [ftp-like CLI library header](https://github.com/lnigra/MaintenanceConsole) I'm developing. Will try to install and verify it tomorrow morning and use it for the flight. This will allow the chase crew to directly read the Ground Unit's log file in the Serial Monitor should it be required to help locate the payload.
