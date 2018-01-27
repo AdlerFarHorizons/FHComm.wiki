@@ -1,0 +1,2 @@
+### 2018-01-26 Lou Nigra
+Created a dev branch off the master that was intended for the Nite-Lite flight tomorrow in order to incorporate the ftp-like CLI library header I'm developing. This will allow the chase crew to directly read the Ground Unit's log file in the Serial Monitor should it be required to help locate the payload. 
