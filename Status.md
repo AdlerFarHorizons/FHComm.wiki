@@ -1,5 +1,11 @@
+### 2018-01-31 Lou Nigra
+**Flight 115:**
+- Chase crew had difficulties with the ground unit, so Payload reception of ground unit transmissions wasn't tested. Don't know if the extended reception window fixes the problem.
+
 ### 2018-01-27 Lou Nigra
-**Will use _master_ for flight today:** Changed my mind about loading the dev version for the flight today. I forgot that it's relatively easy to get the SD card out of the Ground Unit: Remove the lid and CAREFULLY (avoid bending) remove the larger shield cover.
+**Will use _master_ for flight today:** Changed my mind about loading the dev version for the flight today. I forgot that it's relatively easy to get the SD card out of the Ground Unit: Remove the lid and CAREFULLY (avoid bending) remove the larger shield cover. e Software has some improvements:
+- Missed ground packets may be due to insufficient time to transmit and receive full ground packet with only one second before power saving. The window was extended to two seconds.
+- To see if there's any RF interference causing the problem, the payload unit now measures the background spectrum prior to transmission and sends it with the packet. The Ground unit now has a n ASCII-Graphics display of the downloaded spectrum on its serial monitor.
 
 **Current Drain/Battery Life:** With the software changes being flown today, I decided to measure the Payload Unit current for battery life estimates:
 
