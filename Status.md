@@ -1,6 +1,6 @@
 ### 2018-01-31 Lou Nigra
 **Flight 115:**
-- Chase crew had difficulties with the ground unit, so Payload reception of ground unit transmissions wasn't tested. Don't know if the extended reception window fixes the problem.
+- Chase crew had difficulties with the ground unit and got, so Payload reception of ground unit transmissions wasn't tested. Don't know if the extended reception window fixes the problem.
 
 ### 2018-01-27 Lou Nigra
 **Will use _master_ for flight today:** Changed my mind about loading the dev version for the flight today. I forgot that it's relatively easy to get the SD card out of the Ground Unit: Remove the lid and CAREFULLY (avoid bending) remove the larger shield cover. e Software has some improvements:
