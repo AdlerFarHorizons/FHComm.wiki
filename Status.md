@@ -1,3 +1,10 @@
+### 2018-06-13 Lou Nigra
+**Flight 119:**
+- Demonstrated communications with the OBC via the XBee link with a simple message echo from the payload transceiver and the OBC. It seemed to take two tries to get the OBC echo to work.
+- There is still a serious problem with the uplink range, which cut out at about 2000m. This range is on order of 1/100 of the expected range at full sensitivity. The sampled background spectrum viewed on the ground was on the order of 40 dB above the sensitivity level noise which would reduce the range by that amount. So, the likely candidate is excess noise from some source.
+- It's not likely to be noise from other payload elements as this flight only had the OBC, a Byonics beacon and the new low power beacon. None of these produce much noise based on lab measurements with a sniffer antenna. So, it's either self-generated (by the transceiver) or there is some ground-based interference.
+- The flight was limited to a short ground range and there is an airport nearby so this is another candidate.
+
 ### 2018-01-31 Lou Nigra
 **Flight 115:**
 - Chase crew had difficulties with the ground unit and never got it functional for any length of time, so Payload reception of ground unit transmissions wasn't tested. Don't know if the extended reception window fixes the problem.
